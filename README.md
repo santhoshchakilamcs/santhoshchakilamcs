@@ -7,7 +7,6 @@ I build production AI systems that people actually use — LLM applications, RAG
 - 🔭 Currently: MBA in Data Science & Leadership at Concordia University Texas (Aug 2026 – Aug 2027)
 - 💼 Previously: Data Scientist at InterspectAI — production voice AI and evaluation frameworks
 - 📫 Open to Data Scientist / AI Engineer opportunities
-- ⚡ Outside work I design Telugu movie-dialogue tees
 
 ## 🛠️ Tech Stack
 
