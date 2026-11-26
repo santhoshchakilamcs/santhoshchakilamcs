@@ -50,7 +50,7 @@ I build production AI systems that people actually use — LLM applications, RAG
 ## 💼 Experience
 
 - **Data Scientist, InterspectAI** (Apr 2025 – Jun 2026) — Production voice AI (LiveKit, WebRTC) and an evaluation framework scoring 92% agreement with expert reviewers across 500+ runs.
-- **Data Scientist, Arizona State University** (Aug 2024 – Mar 2025) — Hybrid retrieval (ChromaDB + BM25) and a LangGraph multi-agent platform.
+- **Research Assistant, Arizona State University** (Aug 2024 – Mar 2025) — Hybrid retrieval (ChromaDB + BM25) and a LangGraph multi-agent platform.
 - **Data Science Intern, The Home Depot** (May – Jul 2023) — BigQuery pipelines over tens of millions of daily transactions, A/B testing, Tableau dashboards.
 - **Data Scientist, Tata Consultancy Services** (May 2021 – Jul 2022) — Fraud models on insurance claims, about $2M/year in savings.
 - **Data Analyst, Gagan Innovations** (Nov 2019 – Apr 2021) — Customer segmentation, churn analysis, and Tableau dashboards for senior leadership.
