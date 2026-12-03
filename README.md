@@ -32,10 +32,6 @@ I build production AI systems that people actually use — LLM applications, RAG
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 📊 GitHub Stats
-
-![Santhosh's GitHub stats](https://github-readme-stats.vercel.app/api?username=santhoshchakilamcs&show_icons=true&theme=tokyonight)
-
 ## 🚀 Featured Projects
 
 - **[Agentic Trust Friction Orchestrator](https://github.com/santhoshchakilamcs/Agentic-Trust-Friction-Orchestrator)** — Multi-agent payment-risk system. 10,000+ transactions/hour at sub-200ms median latency, 82 pytest tests.
